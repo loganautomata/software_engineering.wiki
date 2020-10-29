@@ -5,6 +5,10 @@
 * [可行性研究报告](FSR)
 * [小组分工](Teamwork)
 
+## Plan
+
+* [Project Plan](ProjectPlan)
+
 ## Getting Started
 
 * [API Reference](API)
