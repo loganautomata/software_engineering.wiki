@@ -329,3 +329,10 @@
 ## 备注
 
 前往[我的文档](https://wiki.loganren.xyz/#/API/Course/)可获得更好的阅读体验.
+
+### 长期有效的测试Token
+
+|     用户名      |  密码  |         AccesssToken       |
+| :-------------: | :-----: | :------------------: |
+|    Sagiri     | kawaiiimouto  |        eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvYXBpLmxvZ2FucmVuLnh5eiIsImF1ZCI6Imh0dHBzOlwvXC90ZXN0LmxvZ2FucmVuLnh5eiIsImlhdCI6MTYwMzk0NjMxOCwiZXhwIjoxNjA2NTM4MzE4LCJuYmYiOjE2MDM5NDYzMjEsInN1YiI6ImNvdXJzZSIsImRhdGEiOiJTYWdpcmkifQ.fQWVMgb9wuNj0ToX7moMnCOgef9sOBZ45_okA1Mp0UeMHsMgEZbQZZvxEqKhAD08vSzip3PlLV3ebAcA4nJupZ7Q6ZBBgi9pt_clsyt4Go_0hXMnkn-RQw4HTJQ6TZ1Q2RazhFpyEjIxJ_qmq-0sS6C5gnMg8XbNEKxuWuNdgpu8XisvezW6bArhI3FmS3lLpBtdP1DUBFPuWjyRJpiyodB9iPq1TQK7Q3zpdWdZunZAI-61FfUTkOKc4xaspnXy7wtqsdK5DAXQ3ndLS-dJvXkE95YjyJZXBwVjhubOAfhXB4wiPlsu6ekO40-Q9o6fH9J8zyefbonhQsciId8-bA        |
+|     Nier      |TypeENumber2|eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvYXBpLmxvZ2FucmVuLnh5eiIsImF1ZCI6Imh0dHBzOlwvXC90ZXN0LmxvZ2FucmVuLnh5eiIsImlhdCI6MTYwMzk0NjU5NCwiZXhwIjoxNjA2NTM4NTk0LCJuYmYiOjE2MDM5NDY1OTcsInN1YiI6ImNvdXJzZSIsImRhdGEiOiJOaWVyIn0.rLnmiTcL6cvxgLXNYqBud2z1eCmYFG-NZ7VKAVi5al1vrYJnRS_wTxdBeQigIQrXdhhQ5IrQ2mofd-riG1K7n-H12hDoFY6ZJ-PQUMZ_9kuvUGht1BbteqNubKyOLShCJxbvlLpkZLPXP1zHmVtLQ1F0LALQ9Ix243lCaUYyUndGFsJyYn79EQFfn3EzP3ThyTcbnCdkA_fAWibdGMRA5Vwi1F5rLkHDVr2FtCNljVUjaZvSNdsccvdqkKBLVNPRbjjAm4uc0tTNQ0l_rQRoywi-79bdterbqu_Tc70pVjjdd09Yi4ySvPD5bZYui--TumGsDQ7GQhRrdqkeG8sYxg| 
