@@ -3,11 +3,8 @@
 * [项目简介](Home)
 * [项目规划](BusinessPlan)
 * [可行性研究报告](FSR)
+* [项目规划表](ProjectPlan)
 * [小组分工](Teamwork)
-
-## Plan
-
-* [Project Plan](ProjectPlan)
 
 ## Getting Started
 
