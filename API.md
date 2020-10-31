@@ -326,6 +326,40 @@
 - 所有API调用均可跨域访问.
 - 调用需要用户权限的接口必须在请求头Authorzation字段中加入access_token作为权限验证. 为了减少请求次数以及方便前端编码, 未使用refresh_token作为刷新access_token的方式, 使用access_token到期刷新机制. 每个access_token的存活周期为20min, 到期失效, 但过期后20min中内为刷新时间, 服务器中收到到期Token后会在响应头Authorzation字段中加入新的access_token返回给前端. 每个过期access_token仅有一次更新机会.
 
+## 数据字典
+
+### 用户表
+
+| 字段            | 类型            | 空   | 默认 | 注释                   |
+| :-------------- | :-------------- | :--- | ---- | ---------------------- |
+| id              | bigint unsigned | 否   |      | 主键                   |
+| username        | varchar(13)     | 否   |      | 唯一索引, 用户名       |
+| password        | char(60)        | 否   |      | 密码                   |
+| status          | tinyint         | 否   | 0    | 用户状态 0:正常 1:异常 |
+| create_time     | int unsigned    | 否   |      | 创建账号时间           |
+| last_login_time | int unsigned    | 否   |      | 上次登录时间           |
+| last_login_ipv4 | int unsigned    | 否   |      | 上次登录IP             |
+
+### 课程表
+
+| 字段        | 类型            | 空   | 默认 | 注释             |
+| :---------- | :-------------- | :--- | ---- | ---------------- |
+| id          | bigint unsigned | 否   |      | 主键             |
+| course_id   | bigint unsigned | 否   |      | 唯一索引, 课程ID |
+| coursename  | varchar(13)     | 否   |      | 课程名           |
+| teachername | varchar(13)     | 否   |      | 教师名           |
+| score       | int             | 否   |      | 课程评分         |
+
+### 评分表
+
+| 字段        | 类型            | 空   | 默认 | 注释             |
+| :---------- | :-------------- | :--- | ---- | ---------------- |
+| id          | bigint unsigned | 否   |      | 主键             |
+| course_id   | bigint unsigned | 否   |      | 外键, 评分课程ID |
+| username    | varchar(13)     | 否   |      | 外键, 评分用户名 |
+| score       | int             | 否   |      | 评分             |
+| create_time | int unsigned    | 否   |      | 评分时间         |
+
 ## 备注
 
 前往[我的文档](https://wiki.loganren.xyz/#/API/Course/)可获得更好的阅读体验.
