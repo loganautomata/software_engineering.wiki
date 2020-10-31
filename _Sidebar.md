@@ -2,7 +2,6 @@
 
 * [项目简介](Home)
 * [需求分析](FSR)
-* [项目规划表](ProjectPlan)
 * [小组分工](Teamwork)
 
 ## Getting Started
