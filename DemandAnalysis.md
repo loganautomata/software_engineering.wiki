@@ -46,7 +46,7 @@
 
 ### ER图
 
-截图发我.
+![0.jpg](https://images.loganren.xyz/images/2020/10/31/0.jpg)
 
 ## 性能需求
 
