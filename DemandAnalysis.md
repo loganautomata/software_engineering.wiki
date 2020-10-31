@@ -50,7 +50,7 @@
 
 ### 数据流分析
 
-数据流图截图发我.
+![1.jpg](https://images.loganren.xyz/images/2020/10/31/1.jpg)
 
 ### ER图
 
