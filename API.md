@@ -264,9 +264,7 @@
 
 |   参数名   |            必选            |  类型  |   说明   |
 | :--------: | :------------------------: | :----: | :------: |
-|  username  |           非必选           | string |  用户名  |
-|  password  |           非必选           | string |   密码   |
-| passwordRe | 非必选(选择password后必选) | string | 重复密码 |
+| N/A | N/A | N/A | N/A |
 
 ### 返回示例
 
@@ -368,5 +366,6 @@
 
 |     用户名      |  密码  |         AccesssToken       |
 | :-------------: | :-----: | :------------------: |
-|    Sagiri     | kawaiiimouto  |        eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvYXBpLmxvZ2FucmVuLnh5eiIsImF1ZCI6Imh0dHBzOlwvXC90ZXN0LmxvZ2FucmVuLnh5eiIsImlhdCI6MTYwMzk0NjMxOCwiZXhwIjoxNjA2NTM4MzE4LCJuYmYiOjE2MDM5NDYzMjEsInN1YiI6ImNvdXJzZSIsImRhdGEiOiJTYWdpcmkifQ.fQWVMgb9wuNj0ToX7moMnCOgef9sOBZ45_okA1Mp0UeMHsMgEZbQZZvxEqKhAD08vSzip3PlLV3ebAcA4nJupZ7Q6ZBBgi9pt_clsyt4Go_0hXMnkn-RQw4HTJQ6TZ1Q2RazhFpyEjIxJ_qmq-0sS6C5gnMg8XbNEKxuWuNdgpu8XisvezW6bArhI3FmS3lLpBtdP1DUBFPuWjyRJpiyodB9iPq1TQK7Q3zpdWdZunZAI-61FfUTkOKc4xaspnXy7wtqsdK5DAXQ3ndLS-dJvXkE95YjyJZXBwVjhubOAfhXB4wiPlsu6ekO40-Q9o6fH9J8zyefbonhQsciId8-bA        |
-|     Nier      |TypeENumber2|eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvYXBpLmxvZ2FucmVuLnh5eiIsImF1ZCI6Imh0dHBzOlwvXC90ZXN0LmxvZ2FucmVuLnh5eiIsImlhdCI6MTYwMzk0NjU5NCwiZXhwIjoxNjA2NTM4NTk0LCJuYmYiOjE2MDM5NDY1OTcsInN1YiI6ImNvdXJzZSIsImRhdGEiOiJOaWVyIn0.rLnmiTcL6cvxgLXNYqBud2z1eCmYFG-NZ7VKAVi5al1vrYJnRS_wTxdBeQigIQrXdhhQ5IrQ2mofd-riG1K7n-H12hDoFY6ZJ-PQUMZ_9kuvUGht1BbteqNubKyOLShCJxbvlLpkZLPXP1zHmVtLQ1F0LALQ9Ix243lCaUYyUndGFsJyYn79EQFfn3EzP3ThyTcbnCdkA_fAWibdGMRA5Vwi1F5rLkHDVr2FtCNljVUjaZvSNdsccvdqkKBLVNPRbjjAm4uc0tTNQ0l_rQRoywi-79bdterbqu_Tc70pVjjdd09Yi4ySvPD5bZYui--TumGsDQ7GQhRrdqkeG8sYxg| 
+|    Sagiri     |   |        eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvYXBpLmxvZ2FucmVuLnh5eiIsImF1ZCI6Imh0dHBzOlwvXC90ZXN0LmxvZ2FucmVuLnh5eiIsImlhdCI6MTYwMzk0NjMxOCwiZXhwIjoxNjA2NTM4MzE4LCJuYmYiOjE2MDM5NDYzMjEsInN1YiI6ImNvdXJzZSIsImRhdGEiOiJTYWdpcmkifQ.fQWVMgb9wuNj0ToX7moMnCOgef9sOBZ45_okA1Mp0UeMHsMgEZbQZZvxEqKhAD08vSzip3PlLV3ebAcA4nJupZ7Q6ZBBgi9pt_clsyt4Go_0hXMnkn-RQw4HTJQ6TZ1Q2RazhFpyEjIxJ_qmq-0sS6C5gnMg8XbNEKxuWuNdgpu8XisvezW6bArhI3FmS3lLpBtdP1DUBFPuWjyRJpiyodB9iPq1TQK7Q3zpdWdZunZAI-61FfUTkOKc4xaspnXy7wtqsdK5DAXQ3ndLS-dJvXkE95YjyJZXBwVjhubOAfhXB4wiPlsu6ekO40-Q9o6fH9J8zyefbonhQsciId8-bA        |
+|     Nier      | 
+ |eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvYXBpLmxvZ2FucmVuLnh5eiIsImF1ZCI6Imh0dHBzOlwvXC90ZXN0LmxvZ2FucmVuLnh5eiIsImlhdCI6MTYwMzk0NjU5NCwiZXhwIjoxNjA2NTM4NTk0LCJuYmYiOjE2MDM5NDY1OTcsInN1YiI6ImNvdXJzZSIsImRhdGEiOiJOaWVyIn0.rLnmiTcL6cvxgLXNYqBud2z1eCmYFG-NZ7VKAVi5al1vrYJnRS_wTxdBeQigIQrXdhhQ5IrQ2mofd-riG1K7n-H12hDoFY6ZJ-PQUMZ_9kuvUGht1BbteqNubKyOLShCJxbvlLpkZLPXP1zHmVtLQ1F0LALQ9Ix243lCaUYyUndGFsJyYn79EQFfn3EzP3ThyTcbnCdkA_fAWibdGMRA5Vwi1F5rLkHDVr2FtCNljVUjaZvSNdsccvdqkKBLVNPRbjjAm4uc0tTNQ0l_rQRoywi-79bdterbqu_Tc70pVjjdd09Yi4ySvPD5bZYui--TumGsDQ7GQhRrdqkeG8sYxg| 
