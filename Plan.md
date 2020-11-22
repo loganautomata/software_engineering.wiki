@@ -7,26 +7,26 @@ gantt
 title 软件工程项目进度
 dateFormat YYYY-MM-DD
 section 后端API
-Token API : active, 2020-10-26, 14d
-用户 API : 14d
-课程 API : 14d
+Token API : done, 2020-10-26, 14d
+用户 API : done, 14d
+课程 API : active, 14d
 评分评论 API : 14d
 section 登录, 注册页
-登录, 注册页 : active, 2020-10-26, 14d
-前端逻辑 : 14d
-CSS美化 :　14d
+登录, 注册页 : done, 2020-10-26, 14d
+前端逻辑 : active, 14d
+CSS美化 :　done, 14d
 section 用户信息(更新)页
-用户信息页 : active, 2020-10-26, 14d
-前端逻辑 : 14d
-CSS美化 : 14d
+用户信息页 : done, 2020-10-26, 14d
+前端逻辑 : active, 14d
+CSS美化 : done, 14d
 section 首页
-首页 : active, 2020-10-26, 14d
-前端逻辑 : 14d
-CSS美化 : 14d
+首页 : done, 2020-10-26, 14d
+前端逻辑 : active, 14d
+CSS美化 : done, 14d
 section 课程详情页
-课程详情页 : active, 2020-10-26, 14d
-前端逻辑 : 14d
-CSS美化 : 14d
+课程详情页 : done, 2020-10-26, 14d
+前端逻辑 : active, 14d
+CSS美化 : done, 14d
 ```
 
 ## 项目分工
