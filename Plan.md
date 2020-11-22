@@ -20,7 +20,7 @@ section 用户信息(更新)页
 前端逻辑 : active, 14d
 CSS美化 : done, 14d
 section 首页
-主页 : done, 2020-10-26, 14d
+首页 : done, 2020-10-26, 14d
 前端逻辑 : active, 14d
 CSS美化 : done, 14d
 section 课程详情页
