@@ -3,6 +3,7 @@
 * [项目简介](Home)
 * [项目规划](Plan)
 * [小组分工](Teamwork)
+* [用户手册](Help)
 
 ## Getting Started
 
